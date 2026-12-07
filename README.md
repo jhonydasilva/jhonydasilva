@@ -4,7 +4,9 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Initializing+developer+system...;Software+Development+%7C+Automation;Exploring+Artificial+Intelligence;Building+solutions.+Always+learning.)](https://github.com/DenverCoder1/readme-typing-svg)
 
-![Status](https://img.shields.io/badge/SYSTEM-ONLINE-36F5A2?style=flat-square&labelColor=050B14) ![Location](https://img.shields.io/badge/BASE-BRAZIL-00D9FF?style=flat-square&labelColor=050B14) ![Career](https://img.shields.io/badge/OPEN_TO-TECH_OPPORTUNITIES-8B5CF6?style=flat-square&labelColor=050B14)
+![Status](https://img.shields.io/badge/SYSTEM-ONLINE-36F5A2?style=flat-square&labelColor=050B14)
+![Location](https://img.shields.io/badge/BASE-BRAZIL-00D9FF?style=flat-square&labelColor=050B14)
+![Career](https://img.shields.io/badge/OPEN_TO-TECH_OPPORTUNITIES-8B5CF6?style=flat-square&labelColor=050B14)
 
 </div>
 
@@ -37,18 +39,45 @@ Busco oportunidades de estágio e trainee em tecnologia para evoluir tecnicament
 ## 04 / Projetos selecionados
 
 <table>
-<tr><td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
+
 <h3>DTG Bot</h3>
+
 <p>Automação de comunidades Discord, gerenciamento de eventos, rankings, economia virtual e integração com serviços externos.</p>
-<img src="https://img.shields.io/badge/Node.js-050B14?style=flat-square&logo=nodedotjs&logoColor=36F5A2" alt="Node.js"/> <img src="https://img.shields.io/badge/PostgreSQL-050B14?style=flat-square&logo=postgresql&logoColor=00D9FF" alt="PostgreSQL"/>
+
+<img src="https://img.shields.io/badge/Node.js-050B14?style=flat-square&logo=nodedotjs&logoColor=36F5A2" alt="Node.js"/>
+<img src="https://img.shields.io/badge/PostgreSQL-050B14?style=flat-square&logo=postgresql&logoColor=00D9FF" alt="PostgreSQL"/>
+
 <p><code>CLIENT PROJECT / PRIVATE</code></p>
-</td><td width="50%" valign="top">
+
+</td>
+<td width="50%" valign="top">
+
 <h3>AI GitHub Butler</h3>
+
 <p>Assistente baseado em RAG para ajudar recrutadores a explorar informações sobre projetos e competências de desenvolvimento.</p>
-<img src="https://img.shields.io/badge/Python-050B14?style=flat-square&logo=python&logoColor=00D9FF" alt="Python"/> <img src="https://img.shields.io/badge/Streamlit-050B14?style=flat-square&logo=streamlit&logoColor=FF6B81" alt="Streamlit"/>
+
+<img src="https://img.shields.io/badge/Python-050B14?style=flat-square&logo=python&logoColor=00D9FF" alt="Python"/>
+<img src="https://img.shields.io/badge/Streamlit-050B14?style=flat-square&logo=streamlit&logoColor=FF6B81" alt="Streamlit"/>
+
 <p><a href="https://github.com/jhonydasilva?tab=repositories">Explorar repositórios</a></p>
-</td></tr>
-<tr><td colspan="2" valign="top"><h3>DTG Documentation Platform</h3><p>Portal de documentação com autenticação, organização de conteúdo e gerenciamento de acesso para equipe e cliente.</p><img src="https://img.shields.io/badge/Supabase-050B14?style=flat-square&logo=supabase&logoColor=36F5A2" alt="Supabase"/> <code>PRIVATE PLATFORM</code></td></tr>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+<h3>DTG Documentation Platform</h3>
+
+<p>Portal de documentação com autenticação, organização de conteúdo e gerenciamento de acesso para equipe e cliente.</p>
+
+<img src="https://img.shields.io/badge/Supabase-050B14?style=flat-square&logo=supabase&logoColor=36F5A2" alt="Supabase"/>
+
+<p><code>PRIVATE PLATFORM</code></p>
+
+</td>
+</tr>
 </table>
 
 ## 05 / Current objectives
@@ -68,24 +97,39 @@ shiro@dev-system:~$ _
 ## 06 / GitHub telemetry
 
 <div align="center">
+
 <img width="48%" src="https://github-readme-stats.vercel.app/api?username=jhonydasilva&show_icons=true&bg_color=050b14&title_color=00d9ff&text_color=c9d8e8&icon_color=8b5cf6&hide_border=true" alt="GitHub Stats"/>
+
 <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhonydasilva&layout=compact&bg_color=050b14&title_color=00d9ff&text_color=c9d8e8&hide_border=true" alt="Top Languages"/>
 
 <img width="80%" src="https://streak-stats.demolab.com?user=jhonydasilva&theme=dark&hide_border=true&background=050B14&ring=00D9FF&fire=8B5CF6&currStreakLabel=00D9FF" alt="GitHub Streak"/>
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jhonydasilva&bg_color=050b14&color=00d9ff&line=8b5cf6&point=36f5a2&area=true&hide_border=true" alt="Activity Graph"/>
+
 </div>
 
 ## 07 / Achievements
 
 <div align="center">
+
 <img width="100%" src="https://github-profile-trophy.vercel.app/?username=jhonydasilva&theme=algolia&no-frame=true&no-bg=true&column=4&margin-w=10&margin-h=10" alt="GitHub Trophies"/>
+
 </div>
 
 ## 08 / Contribution matrix
 
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/jhonydasilva/jhonydasilva/output/github-contribution-grid-snake.svg" alt="Snake contribution animation"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jhonydasilva/jhonydasilva/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jhonydasilva/jhonydasilva/output/github-contribution-grid-snake.svg">
+  <img width="100%" alt="Snake contribution animation" src="https://raw.githubusercontent.com/jhonydasilva/jhonydasilva/output/github-contribution-grid-snake-dark.svg">
+</picture>
+
+<br/>
+
+<img src="https://img.shields.io/badge/CONTRIBUTION_SYSTEM-ONLINE-36F5A2?style=flat-square&labelColor=050B14" alt="Contribution System"/>
+
 </div>
 
 ## 09 / Connect
@@ -93,7 +137,11 @@ shiro@dev-system:~$ _
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-CONNECT-00D9FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=050B14)](https://www.linkedin.com/in/jhonydev/)
+
 [![GitHub](https://img.shields.io/badge/GitHub-EXPLORE-8B5CF6?style=for-the-badge&logo=github&logoColor=white&labelColor=050B14)](https://github.com/jhonydasilva)
 
+<br/>
+
 <img src="assets/footer.svg" width="100%" alt="End of transmission — always evolving"/>
+
 </div>
