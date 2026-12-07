@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="SHIRO.DEV — Intelligent Developer System" />
+<img src="assets/banner.svg" width="100%" alt="JHONY.DEV — Full Stack Developer" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Initializing+developer+system...;Software+Development+%7C+Automation;Exploring+Artificial+Intelligence;Building+solutions.+Always+learning.)](https://github.com/DenverCoder1/readme-typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1500&color=00D9FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Software+Engineering+%26+Architecture;Artificial+Intelligence+%26+Automation;Turning+ideas+into+digital+solutions.)](https://github.com/DenverCoder1/readme-typing-svg)
 
 ![Status](https://img.shields.io/badge/SYSTEM-ONLINE-36F5A2?style=flat-square&labelColor=050B14)
 ![Location](https://img.shields.io/badge/BASE-BRAZIL-00D9FF?style=flat-square&labelColor=050B14)
@@ -24,9 +24,23 @@
 
 <div align="center">
 
-![Stack](https://skillicons.dev/icons?i=js,ts,py,html,css,nodejs,postgres,supabase&theme=dark&perline=8)
+### Front-end & Mobile
 
-**JavaScript · TypeScript · Python · HTML · CSS · Node.js · PostgreSQL · Supabase**
+![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark)
+
+**HTML · CSS · JavaScript · TypeScript · React · React Native**
+
+### Back-end
+
+![Backend](https://skillicons.dev/icons?i=nodejs,java,spring,py&theme=dark)
+
+**Node.js · Java · Spring Boot · Python**
+
+### Database & Infrastructure
+
+![Database](https://skillicons.dev/icons?i=postgres,mongodb,supabase,docker&theme=dark)
+
+**PostgreSQL · MongoDB · Supabase · Docker**
 
 </div>
 
@@ -36,7 +50,14 @@
 
 ![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux,discord&theme=dark)
 
-**Git · GitHub · VS Code · Linux · Discord · PM2 · Streamlit**
+**Git · GitHub · VS Code · Linux · Discord**
+
+<br/>
+
+![PM2](https://img.shields.io/badge/PM2-050B14?style=for-the-badge&logo=pm2&logoColor=00D9FF)
+![Streamlit](https://img.shields.io/badge/Streamlit-050B14?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
+![Scrum](https://img.shields.io/badge/SCRUM-050B14?style=for-the-badge&logoColor=36F5A2)
+![Kanban](https://img.shields.io/badge/KANBAN-050B14?style=for-the-badge&logoColor=8B5CF6)
 
 </div>
 
@@ -48,10 +69,11 @@
 
 <h3>DTG Bot</h3>
 
-<p>Automação de comunidades Discord, gerenciamento de eventos, rankings, economia virtual e integração com serviços externos.</p>
+<p>Sistema de automação para comunidades Discord, com gerenciamento de eventos, rankings, economia virtual e integração com serviços externos.</p>
 
 <img src="https://img.shields.io/badge/Node.js-050B14?style=flat-square&logo=nodedotjs&logoColor=36F5A2" alt="Node.js"/>
 <img src="https://img.shields.io/badge/PostgreSQL-050B14?style=flat-square&logo=postgresql&logoColor=00D9FF" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/Discord.js-050B14?style=flat-square&logo=discord&logoColor=5865F2" alt="Discord.js"/>
 
 <p><code>CLIENT PROJECT / PRIVATE</code></p>
 
@@ -60,10 +82,11 @@
 
 <h3>AI GitHub Butler</h3>
 
-<p>Assistente baseado em RAG para ajudar recrutadores a explorar informações sobre projetos e competências de desenvolvimento.</p>
+<p>Assistente de inteligência artificial baseado em RAG, desenvolvido para ajudar recrutadores a explorar informações sobre projetos e competências técnicas.</p>
 
 <img src="https://img.shields.io/badge/Python-050B14?style=flat-square&logo=python&logoColor=00D9FF" alt="Python"/>
 <img src="https://img.shields.io/badge/Streamlit-050B14?style=flat-square&logo=streamlit&logoColor=FF6B81" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/Artificial_Intelligence-050B14?style=flat-square&logoColor=8B5CF6" alt="Artificial Intelligence"/>
 
 <p><a href="https://github.com/jhonydasilva?tab=repositories">Explorar repositórios</a></p>
 
@@ -74,9 +97,10 @@
 
 <h3>DTG Documentation Platform</h3>
 
-<p>Portal de documentação com autenticação, organização de conteúdo e gerenciamento de acesso para equipe e cliente.</p>
+<p>Plataforma de documentação com autenticação, organização de conteúdo, gerenciamento de acesso e integração de serviços para equipe de desenvolvimento e cliente.</p>
 
 <img src="https://img.shields.io/badge/Supabase-050B14?style=flat-square&logo=supabase&logoColor=36F5A2" alt="Supabase"/>
+<img src="https://img.shields.io/badge/TypeScript-050B14?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript"/>
 
 <p><code>PRIVATE PLATFORM</code></p>
 
@@ -87,15 +111,16 @@
 ## 05 / Current objectives
 
 ```text
-shiro@dev-system:~$ cat objectives.log
+jhony@dev-system:~$ cat objectives.log
 
 [ACTIVE]  Evoluir em engenharia de software e arquitetura
 [ACTIVE]  Desenvolver aplicações com IA e automação
+[ACTIVE]  Construir aplicações escaláveis e eficientes
 [ACTIVE]  Aprimorar testes, documentação e boas práticas
 [ACTIVE]  Contribuir com projetos open source
 [SEEKING] Oportunidades de estágio e trainee em TI
 
-shiro@dev-system:~$ _
+jhony@dev-system:~$ _
 ```
 
 ## 06 / GitHub telemetry
@@ -106,7 +131,11 @@ shiro@dev-system:~$ _
 
 <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhonydasilva&layout=compact&bg_color=050b14&title_color=00d9ff&text_color=c9d8e8&hide_border=true" alt="Top Languages"/>
 
+<br/>
+
 <img width="80%" src="https://streak-stats.demolab.com?user=jhonydasilva&theme=dark&hide_border=true&background=050B14&ring=00D9FF&fire=8B5CF6&currStreakLabel=00D9FF" alt="GitHub Streak"/>
+
+<br/>
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jhonydasilva&bg_color=050b14&color=00d9ff&line=8b5cf6&point=36f5a2&area=true&hide_border=true" alt="Activity Graph"/>
 
@@ -140,12 +169,23 @@ shiro@dev-system:~$ _
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-CONNECT-00D9FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=050B14)](https://www.linkedin.com/in/jhonydev/)
+**Let's build something extraordinary.**
 
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-CONNECT-00D9FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=050B14)](https://www.linkedin.com/in/jhonydev/)
 [![GitHub](https://img.shields.io/badge/GitHub-EXPLORE-8B5CF6?style=for-the-badge&logo=github&logoColor=white&labelColor=050B14)](https://github.com/jhonydasilva)
 
 <br/>
 
-<img src="assets/footer.svg" width="100%" alt="End of transmission — always evolving"/>
+![Profile Views](https://komarev.com/ghpvc/?username=jhonydasilva&label=PROFILE+VIEWS&color=0891b2&style=flat-square)
+
+<br/>
+
+**JHONY.DEV**
+
+`BUILD. LEARN. EVOLVE.`
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B14,50:0E7490,100:8B5CF6&height=100&section=footer" width="100%" alt="Footer"/>
 
 </div>
