@@ -12,9 +12,13 @@
 
 ## 01 / Sobre mim
 
-Sou **Jhony (Shirodev)**, desenvolvedor com foco em automação, aplicações web e integração de sistemas. Desenvolvo soluções que conectam interfaces, APIs, bancos de dados e serviços, com interesse especial em inteligência artificial aplicada.
+💻 Desenvolvedor Web Full Stack focado em construir aplicações escaláveis e de alta performance. Ao longo da minha jornada, já entreguei mais de 20 projetos, aplicando conhecimentos em Java, JavaScript, TypeScript, React, React Native, Node.js, Spring Boot, PostgreSQL, MongoDB e Docker.
 
-Busco oportunidades de estágio e trainee em tecnologia para evoluir tecnicamente e contribuir com soluções reais.
+🚀 Tenho perfil analítico e gosto de otimizar processos, sempre apoiado em boas práticas de desenvolvimento e arquitetura de software. Atuo com metodologias ágeis (SCRUM e Kanban), o que me ajuda a manter entregas organizadas e previsíveis.
+
+🗣️ Estou em constante evolução no inglês, com boa capacidade de leitura e escrita e avançando na conversação. Isso já me permite colaborar em contextos internacionais e projetos globais. Sou proativo, me comunico com clareza e tenho mentalidade voltada para inovação e resolução de problemas.
+
+📌 Estou sempre em busca de desafios que me façam crescer, aprender e gerar valor com tecnologia de ponta. Vamos conversar?
 
 ## 02 / Tech stack
 
