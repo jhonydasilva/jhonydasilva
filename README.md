@@ -108,7 +108,7 @@
 </tr>
 </table>
 
-## 05 / Current objectives
+## 05 / Objetivos atuais
 
 ```text
 jhony@dev-system:~$ cat objectives.log
@@ -141,7 +141,7 @@ jhony@dev-system:~$ _
 
 </div>
 
-## 07 / Achievements
+## 07 / Conquistas
 
 <div align="center">
 
@@ -149,7 +149,7 @@ jhony@dev-system:~$ _
 
 </div>
 
-## 08 / Contribution matrix
+## 08 / Matriz de contribuição
 
 <div align="center">
 
@@ -169,7 +169,7 @@ jhony@dev-system:~$ _
 
 <div align="center">
 
-**Let's build something extraordinary.**
+**Vamos construir algo extraordinário juntos!**
 
 <br/>
 
@@ -184,7 +184,7 @@ jhony@dev-system:~$ _
 
 **JHONY.DEV**
 
-`BUILD. LEARN. EVOLVE.`
+`CONSTRUA. APRENDA. EVOLUA.`
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B14,50:0E7490,100:8B5CF6&height=100&section=footer" width="100%" alt="Footer"/>
 
